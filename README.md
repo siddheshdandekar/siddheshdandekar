@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Siddhesh Dandekar 👋
 
-<!--
-**siddheshdandekar/siddheshdandekar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Translating Data into Decisions using SQL, Power BI & Python
 
-Here are some ideas to get you started:
+I am a data enthusiast who loves turning raw data into meaningful insights. Currently, I am expanding my skill set by pursuing a Data Science with AI course at Internshala. I am passionate about solving business problems through data-driven storytelling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Tech Stack
+- **Data Querying & Manipulation:** SQL, Advanced Excel
+- **Programming:** Python
+- **Data Visualization:** Power BI
+- **Core Concepts:** Statistical Analysis, Data Cleaning, EDA
+
+## Currently Learning
+- Advanced Machine Learning concepts
+- Real-world AI applications
+
+## Let's Connect!
+- **LinkedIn:** www.linkedin.com/in/siddheshdandekar
+
