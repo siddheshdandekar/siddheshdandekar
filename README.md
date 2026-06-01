@@ -1,4 +1,4 @@
-# Hi there, I'm Siddhesh Dandekar 👋
+# Hi there, I'm Siddhesh Dandekar 
 
 ### Data Analyst | Translating Data into Decisions using SQL, Power BI & Python
 
